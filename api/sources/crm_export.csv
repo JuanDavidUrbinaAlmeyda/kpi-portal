@@ -1,0 +1,303 @@
+Deal,Client,Sector,Owner,Stage,Amount,Opened,Closed
+D-1236,Dunmoor energy ,Energy,Amara Nwosu,Closed won,241000,29 Jan 2025,05/14/2025
+D-1001,Larkfield College,Education,Lucia Ferrer,WON,132500,2026-04-08,2026-07-16
+D-1002,Halden Dairy,Food,Amara Nwosu,Won,"$189,000",2025-01-04,03/10/2025
+D-1003,Juniper Dental Group,Health,Amara Nwosu,Won,134500,2025-05-10,2 Oct 2025
+D-1004,Larkfield College,Education,Lucia Ferrer,Won,64000,06/26/2025,10/31/2025
+D-1005,Greywick Storage,Logistics,Amara Nwosu,Lost,73000,03/31/2025,2025-08-02
+D-1006,Larkfield College,Education,Lucia Ferrer,Closed won,53000,6 Feb 2026,6 Mar 2026
+D-1008,Larkfield College,Education,Theo Lindgren,Lead,54000,08/24/2026,
+D-1009,Halden Dairy,Food,Lucia Ferrer,Closed won,31000,30 Jul 2026,2026-11-16
+D-1010,Ironleaf Power,Energy,Jonas Pike,Lost,"63,000.00",09/19/2025,10/26/2025
+D-1011,Dunmoor Energy,Energy,Theo Lindgren,Lost,243000,2025-12-31,2026-01-25
+D-1012,Larkfield College,Education,Theo Lindgren,Closed lost,112500,10/10/2025,2026-03-05
+D-1013,Juniper Dental Group,Health,Amara Nwosu,Lost,176000,12/18/2025,2026-03-22
+D-1014,Kestrel Freight,Logistics,Lucia Ferrer,Lost,107500,12/30/2024,02/03/2025
+D-1015,Larkfield College,Education,Theo Lindgren,In negotiation,60500,2026-09-11,
+D-1016,Greywick Storage,Logistics,Jonas Pike,Closed lost,"108,500.00",2026-08-25,2026-11-19
+D-1002,Halden Dairy,Food,Amara Nwosu,Won,189000,2025-01-04,2025-03-10
+D-1017,Greywick Storage,Logistics,Amara Nwosu,Won,115000,12 Dec 2025,2026-01-21
+D-1018,Greywick Storage,Logistics,Lucia Ferrer,Closed won,122000,06/20/2026,10/09/2026
+D-1019,Kestrel Freight,Logistics,Amara Nwosu,Closed lost,115500,2025-10-24,03/20/2026
+D-1020,Juniper Dental Group,Health,Amara Nwosu,WON,181000,2025-08-18,7 Dec 2025
+D-1021,Halden Dairy,Food,Theo Lindgren,Won,"260,500.00",2026-01-04,04/26/2026
+D-1022,Kestrel Freight Ltd,Logistics,Jonas Pike,Lost,112000,2024-12-26,2025-01-29
+D-1023,Greywick Storage,Logistics,Jonas Pike,Closed lost,"77,500.00",2025-12-03,01/25/2026
+D-1024,Halden Dairy,Food,Amara Nwosu,Lost,"$91,500",2026-06-18,2026-10-26
+D-1025,Dunmoor Energy,Energy,Theo Lindgren,Lost,"$135,000",08/12/2025,12/06/2025
+D-1026,Brightwater Clinics,Health,Lucia Ferrer,Closed won,27500,2025-10-09,2025-12-01
+D-1027,Corvane Logistics,Logistics,Theo Lindgren,Won,53500,05/24/2025,09/15/2025
+D-1028,Halden Dairy,Food,Lucia Ferrer,WON,85500,2025-11-09,2025-12-19
+D-1029,Kestrel Freight,Logistics,Lucia Ferrer,WON,83500,2025-04-14,05/20/2025
+D-1030,Ironleaf Power,Energy,Jonas Pike,Lost,126000,2025-04-07,08/17/2025
+D-1031,Brightwater clinics,Health,Jonas Pike,Lost,168500,2026-03-04,2026-05-16
+D-1032,Corvane Logistics,Logistics,Amara Nwosu,Won,"$170,000",2024-12-08,2025-02-11
+D-1033,Eastmere Schools,Education,Lucia Ferrer,Closed won,"$45,500",2025-03-12,06/30/2025
+D-1034,Eastmere Schools,Education,Amara Nwosu,Won,204500,2025-09-29,02/15/2026
+D-1035,Ironleaf Power,Energy,Jonas Pike,Closed lost,117000,11/19/2025,03/30/2026
+D-1036,Greywick Storage,Logistics,Jonas Pike,Closed lost,"$106,500",2025-03-23,2025-08-02
+D-1037,Brightwater Clinics,Health,Theo Lindgren,Won,"$64,500",2025-12-04,2026-04-17
+D-1038,Kestrel Freight Ltd,Logistics,Theo Lindgren,In negotiation,51500,2026-08-23,
+D-1039,Ironleaf Power,Energy,Lucia Ferrer,Closed won,"$202,500",2026-08-05,2026-10-09
+D-1040,Eastmere Schools,Education,Lucia Ferrer,Closed lost,28500,12/27/2024,04/26/2025
+D-1041,Alder & Finch Foods,Food,Lucia Ferrer,WON,61000,02/21/2026,05/12/2026
+D-1042,Kestrel Freight Ltd,Logistics,Lucia Ferrer,Closed lost,"172,000.00",06/01/2026,2026-09-16
+D-1043,Greywick Storage,Logistics,Amara Nwosu,Lost,268500,3 Dec 2024,2025-02-13
+D-1044, KESTREL FREIGHT,Logistics,Jonas Pike,Lost,203000,2024-11-09,2025-01-26
+D-1045,Greywick Storage,Logistics,Theo Lindgren,Won,"$385,000",2025-04-13,08/07/2025
+D-1258,Eastmere Schools,Education,Amara Nwosu,WON,30000,2026-01-05,2026-03-20
+D-1046,ALDER & FINCH FOODS,Food,Amara Nwosu,Lost,"55,000.00",9 Feb 2026,03/27/2026
+D-1047,Kestrel Freight,Logistics,Amara Nwosu,In negotiation,"56,000.00",09/30/2026,
+D-1048,Juniper Dental Group,Health,Amara Nwosu,Lost,174000,2025-03-31,5 Aug 2025
+D-1049,Kestrel Freight,Logistics,Jonas Pike,Lost,56500,2026-02-14,2026-06-21
+D-1050,Ironleaf Power,Energy,Theo Lindgren,Closed won,163500,06/02/2026,2026-09-11
+D-1051,Dunmoor energy ,Energy,Lucia Ferrer,WON,"118,000.00",2025-02-04,04/15/2025
+D-1052,Brightwater Clinics,Health,Theo Lindgren,Lost,"$178,500",2025-10-09,2026-01-20
+D-1053,Kestrel Freight,Logistics,Jonas Pike,Lost,"101,000.00",28 Apr 2025,07/15/2025
+D-1054,Eastmere Schools,Education,Jonas Pike,Lost,163500,14 May 2026,2026-06-14
+D-1055,Juniper Dental Group,Health,Theo Lindgren,Lost,"$67,500",2025-01-31,11 Apr 2025
+D-1056,Halden Dairy,Food,Lucia Ferrer,Closed won,"139,000.00",20 Dec 2025,7 May 2026
+D-1057,Juniper Dental Group,Health,Lucia Ferrer,WON,185500,02/04/2026,2026-05-12
+D-1058,Corvane Logistics,Logistics,Amara Nwosu,Lost,88000,19 Oct 2025,7 Dec 2025
+D-1059,Eastmere Schools,Education,Amara Nwosu,WON,"50,500.00",2024-11-20,02/11/2025
+D-1060,Alder & Finch Foods,Food,Jonas Pike,Won,"$144,500",2026-04-11,05/06/2026
+D-1061,Juniper Dental Group,Health,Amara Nwosu,Closed won,"$176,500",5 Dec 2025,2025-12-31
+D-1062,"Brightwater  Clinics, LLC",Health,Amara Nwosu,Lead,92000,2026-10-21,
+D-1063,Halden Dairy,Food,Amara Nwosu,Closed lost,57000,2026-03-13,2026-04-11
+D-1064,Dunmoor energy ,Energy,Amara Nwosu,Lead,"$57,500",2026-11-16,
+D-1065,Halden Dairy,Food,Lucia Ferrer,Closed lost,34000,03/22/2026,2026-07-12
+D-1066,Ironleaf Power,Energy,Jonas Pike,Closed lost,"134,500.00",28 May 2025,07/27/2025
+D-1067,Halden Dairy,Food,Jonas Pike,Lead,"$119,500",14 Jul 2026,
+D-1069, KESTREL FREIGHT,Logistics,Jonas Pike,Closed lost,61500,2026-05-24,5 Oct 2026
+D-1070,Alder & Finch Foods,Food,Theo Lindgren,Closed lost,"$66,500",04/10/2025,05/16/2025
+D-1071,Brightwater clinics,Health,Lucia Ferrer,Won,65500,2026-06-25,2026-10-19
+D-1072,Corvane Logistics,Logistics,Amara Nwosu,Lost,85000,2026-08-13,11/24/2026
+D-1073,Brightwater Clinics,Health,Theo Lindgren,Won,85500,2026-05-29,2026-10-19
+D-1074,Greywick Storage,Logistics,Amara Nwosu,Closed lost,"354,500.00",22 Oct 2025,01/18/2026
+D-1075,Kestrel Freight,Logistics,Lucia Ferrer,Proposal sent,"$139,500",9 Oct 2026,
+D-1076,Larkfield College,Education,Jonas Pike,Lost,"$237,500",2026-07-23,7 Oct 2026
+D-1077,Corvane Logistics,Logistics,Lucia Ferrer,Closed won,"$37,000",2025-06-03,2025-09-08
+D-1078,Larkfield College,Education,Lucia Ferrer,WON,"96,000.00",2025-11-24,26 Jan 2026
+D-1079,Kestrel Freight,Logistics,Theo Lindgren,Lost,65500,2025-05-26,2025-10-16
+D-1080,Ironleaf Power,Energy,Jonas Pike,WON,111500,2024-11-01,02/13/2025
+D-1081,Larkfield College,Education,Theo Lindgren,Lost,81500,2025-03-31,2025-08-13
+D-1082,Alder & Finch Foods,Food,Amara Nwosu,WON,115000,9 May 2025,2025-09-29
+D-1083,Juniper Dental Group,Health,Jonas Pike,Won,"$56,500",23 Dec 2025,2026-03-22
+D-1084,Juniper Dental Group,Health,Amara Nwosu,Proposal,"$37,000",2026-10-18,
+D-1085,Halden Dairy,Food,Lucia Ferrer,Won,63000,02/20/2026,07/10/2026
+D-1086,Ironleaf Power,Energy,Lucia Ferrer,Closed lost,104000,2025-06-30,2025-10-15
+D-1087,Alder & Finch Foods,Food,Jonas Pike,Won,54000,04/23/2025,2025-05-21
+D-1088,Ironleaf Power,Energy,Lucia Ferrer,Closed lost,202500,2026-05-11,2026-07-05
+D-1089,Alder & Finch Foods,Food,Jonas Pike,Closed lost,31000,09/20/2025,11/30/2025
+D-1090,Juniper Dental Group,Health,Jonas Pike,Closed lost,31000,2025-09-20,02/14/2026
+D-1091,Halden Dairy,Food,Theo Lindgren,Closed won,"54,500.00",2025-10-04,02/22/2026
+D-1092,Dunmoor energy ,Energy,Jonas Pike,Lead,372000,2026-08-12,
+D-1093,ALDER & FINCH FOODS,Food,Lucia Ferrer,Closed lost,"107,000.00",02/01/2026,03/08/2026
+D-1094,Greywick Storage,Logistics,Jonas Pike,Closed won,243500,2025-04-22,2025-06-22
+D-1095,Juniper Dental Group,Health,Theo Lindgren,Closed lost,"$69,000",26 Jul 2026,2026-09-12
+D-1096,Greywick Storage,Logistics,Lucia Ferrer,Negotiation,139000,11/15/2026,
+D-1097,Juniper Dental Group,Health,Lucia Ferrer,Won,13000,2025-12-12,2026-03-24
+D-1098,Juniper Dental Group,Health,Theo Lindgren,WON,"$310,500",12/08/2024,2025-01-14
+D-1099,Halden Dairy,Food,Amara Nwosu,Closed lost,"181,500.00",12/06/2025,02/09/2026
+D-1100,Eastmere Schools,Education,Lucia Ferrer,Closed won,"84,000.00",2026-02-28,2026-06-25
+D-1101,Ironleaf Power,Energy,Amara Nwosu,Closed lost,"$139,500",2026-02-10,8 Jul 2026
+D-1102,Halden Dairy,Food,Lucia Ferrer,Closed lost,109500,2025-03-12,2025-05-30
+D-1103,Corvane Logistics,Logistics,Lucia Ferrer,Closed won,"73,000.00",2026-06-28,2026-08-03
+D-1104,Halden Dairy,Food,Jonas Pike,Closed won,"98,500.00",2026-03-25,08/15/2026
+D-1125,ALDER & FINCH FOODS,Food,Jonas Pike,Lead,"$158,000",10/02/2026,
+D-1105,Kestrel Freight,Logistics,Amara Nwosu,Proposal,"$142,500",2026-09-19,
+D-1106,"Brightwater  Clinics, LLC",Health,Amara Nwosu,Closed lost,26000,5 Jun 2025,2025-08-01
+D-1107,ALDER & FINCH FOODS,Food,Theo Lindgren,Closed lost,159000,2025-05-16,06/28/2025
+D-1108,"Brightwater  Clinics, LLC",Health,Jonas Pike,Lost,157500,04/12/2026,05/06/2026
+D-1109,Juniper Dental Group,Health,Lucia Ferrer,Won,110000,2025-03-28,06/02/2025
+D-1110,Eastmere Schools,Education,Amara Nwosu,Closed lost,"$148,500",10/01/2026,10/30/2026
+D-1111,Alder & Finch Foods,Food,Lucia Ferrer,WON,105000,2025-06-14,2025-09-21
+D-1112,Juniper Dental Group,Health,Jonas Pike,Closed lost,48500,2026-09-24,2026-11-17
+D-1113,Larkfield College,Education,Theo Lindgren,WON,"24,000.00",2025-01-27,2025-02-20
+D-1114,Halden Dairy,Food,Theo Lindgren,Lost,56000,2026-09-18,2026-10-29
+D-1115,Brightwater clinics,Health,Amara Nwosu,Negotiation,"$136,500",09/27/2026,
+D-1116,Halden Dairy,Food,Theo Lindgren,Closed lost,53500,2026-05-27,2026-07-03
+D-1117,Corvane Logistics,Logistics,Lucia Ferrer,Closed won,26500,2025-08-17,2025-12-09
+D-1118,Halden Dairy,Food,Amara Nwosu,Lost,"$182,000",2025-02-17,04/01/2025
+D-1119,"Brightwater  Clinics, LLC",Health,Amara Nwosu,Won,"$165,000",2025-11-12,01/22/2026
+D-1120,Juniper Dental Group,Health,Amara Nwosu,Closed lost,172000,2025-12-20,26 Feb 2026
+D-1121,Ironleaf Power,Energy,Lucia Ferrer,WON,77000,06/12/2025,2025-08-02
+D-1122,Corvane Logistics,Logistics,Amara Nwosu,Won,72000,2025-09-08,20 Nov 2025
+D-1123,Greywick Storage,Logistics,Theo Lindgren,Closed lost,"$35,000",2025-05-04,2025-09-06
+D-1124,Greywick Storage,Logistics,Amara Nwosu,In negotiation,254500,2026-08-28,
+D-1125,Alder & Finch Foods,Food,Jonas Pike,Lead,"$158,000",2026-10-02,
+D-1126,Larkfield College,Education,Amara Nwosu,Closed won,"$19,000",2025-06-14,08/25/2025
+D-1127,Eastmere Schools,Education,Jonas Pike,Lost,52500,2026-05-11,09/21/2026
+D-1128,Eastmere Schools,Education,Lucia Ferrer,Closed won,96500,03/17/2025,2025-05-25
+D-1129,Halden Dairy,Food,Lucia Ferrer,Lost,"$89,500",11 Mar 2025,29 Jul 2025
+D-1130,Dunmoor energy ,Energy,Lucia Ferrer,Closed won,40000,2025-03-11,05/07/2025
+D-1131,Brightwater Clinics,Health,Theo Lindgren,Won,232500,06/15/2025,10/29/2025
+D-1132,Brightwater clinics,Health,Jonas Pike,Won,"$93,000",2025-04-25,2025-05-25
+D-1133,Kestrel Freight,Logistics,Lucia Ferrer,Closed won,84500,2026-07-17,2026-11-07
+D-1134,Brightwater Clinics,Health,Lucia Ferrer,Closed won,98000,2025-06-12,10/19/2025
+D-1135,Larkfield College,Education,Amara Nwosu,Closed won,17000,05/16/2026,2026-09-28
+D-1136,Eastmere Schools,Education,Jonas Pike,Won,"$183,500",27 Jul 2026,11/05/2026
+D-1137,Larkfield College,Education,Jonas Pike,Won,89500,2025-06-20,08/19/2025
+D-1138,Eastmere Schools,Education,Theo Lindgren,Lost,157500,2025-11-10,8 Feb 2026
+D-1139,Brightwater Clinics,Health,Lucia Ferrer,Lost,"$183,000",05/18/2025,18 Sep 2025
+D-1140,Larkfield College,Education,Amara Nwosu,Closed won,"78,500.00",07/15/2026,2026-11-09
+D-1141,Alder & Finch Foods,Food,Theo Lindgren,Closed lost,163500,2025-04-23,09/17/2025
+D-1142, KESTREL FREIGHT,Logistics,Theo Lindgren,WON,"$86,500",2026-01-04,2026-02-02
+D-1143,Eastmere Schools,Education,Theo Lindgren,Closed won,94000,18 Oct 2025,16 Dec 2025
+D-1144,Dunmoor Energy Inc,Energy,Amara Nwosu,Closed lost,125000,2026-04-01,07/26/2026
+D-1145,Greywick Storage,Logistics,Theo Lindgren,Lost,83000,23 Jan 2025,2025-02-17
+D-1128,Eastmere Schools,Education,Lucia Ferrer,Closed won,"$96,500",17 Mar 2025,2025-05-25
+D-1146,Brightwater Clinics,Health,Amara Nwosu,Closed won,"$29,000",05/23/2025,2025-09-28
+D-1147,Corvane Logistics,Logistics,Theo Lindgren,WON,92000,2025-01-16,23 Mar 2025
+D-1148,Juniper Dental Group,Health,Amara Nwosu,Closed won,34500,2025-03-26,19 Jun 2025
+D-1149,Corvane Logistics,Logistics,Lucia Ferrer,Closed lost,"34,000.00",07/30/2025,12/10/2025
+D-1150,Kestrel Freight,Logistics,Lucia Ferrer,Won,132500,2025-09-28,02/13/2026
+D-1151,Alder & Finch Foods,Food,Amara Nwosu,Closed won,196500,2025-11-28,2026-01-24
+D-1152,Eastmere Schools,Education,Lucia Ferrer,Closed lost,72500,2025-08-21,2025-10-13
+D-1153,Brightwater Clinics,Health,Amara Nwosu,Won,152000,15 Jul 2026,2026-09-26
+D-1154,Alder & Finch Foods Inc.,Food,Amara Nwosu,Lost,"$137,500",3 Jan 2026,03/29/2026
+D-1155, KESTREL FREIGHT,Logistics,Lucia Ferrer,Closed won,"65,500.00",07/13/2026,19 Aug 2026
+D-1156,Halden Dairy,Food,Amara Nwosu,Lead,92000,2026-10-30,
+D-1157,Juniper Dental Group,Health,Lucia Ferrer,WON,"$21,500",06/22/2026,2026-09-06
+D-1158,Dunmoor Energy,Energy,Amara Nwosu,WON,"$111,500",2025-03-29,2025-07-29
+D-1159,Juniper Dental Group,Health,Theo Lindgren,Lost,75500,2026-01-27,8 Mar 2026
+D-1160,Juniper Dental Group,Health,Amara Nwosu,Closed won,189500,2026-01-25,2026-03-06
+D-1161,Corvane Logistics,Logistics,Amara Nwosu,Closed lost,"318,000.00",2026-06-03,10/08/2026
+D-1162,Greywick Storage,Logistics,Theo Lindgren,Closed won,450000,15 Nov 2025,01/10/2026
+D-1163,Brightwater clinics,Health,Amara Nwosu,WON,31500,2025-04-29,2025-08-23
+D-1164,Dunmoor Energy,Energy,Lucia Ferrer,Lead,268000,2026-10-07,
+D-1165,Greywick Storage,Logistics,Amara Nwosu,Closed lost,21500,2025-05-07,2025-08-23
+D-1043,Greywick Storage,Logistics,Amara Nwosu,Closed lost,268500,2024-12-03,2025-02-13
+D-1166,Halden Dairy,Food,Jonas Pike,Lead,65000,2026-08-15,
+D-1167,Larkfield College,Education,Theo Lindgren,Lost,38500,3 Jan 2026,2026-03-22
+D-1168,Ironleaf Power,Energy,Amara Nwosu,Lost,"$94,000",2026-02-01,2026-05-27
+D-1169,Corvane Logistics,Logistics,Lucia Ferrer,Closed won,"$117,500",2025-08-13,30 Sep 2025
+D-1170,Ironleaf Power,Energy,Lucia Ferrer,Won,302500,2025-03-25,20 May 2025
+D-1171,Juniper Dental Group,Health,Amara Nwosu,Negotiation,"$99,000",10/10/2026,
+D-1172,Halden Dairy,Food,Amara Nwosu,Lost,"31,000.00",2026-09-13,2026-10-13
+D-1173,Larkfield College,Education,Amara Nwosu,Closed lost,38000,09/01/2025,24 Dec 2025
+D-1174,Corvane Logistics,Logistics,Amara Nwosu,Closed lost,239000,07/21/2025,2025-09-23
+D-1175,Alder & Finch Foods,Food,Amara Nwosu,Won,99000,30 Nov 2024,04/05/2025
+D-1176,Alder & Finch Foods,Food,Jonas Pike,Lost,"$117,500",2026-07-23,09/14/2026
+D-1177,Brightwater Clinics,Health,Amara Nwosu,Closed lost,34000,07/01/2025,09/15/2025
+D-1178,ALDER & FINCH FOODS,Food,Theo Lindgren,Closed lost,52500,11/16/2024,04/04/2025
+D-1179,Eastmere Schools,Education,Amara Nwosu,Closed lost,"$102,000",03/08/2025,2025-06-07
+D-1180,Greywick Storage,Logistics,Theo Lindgren,Closed lost,"$131,000",23 Aug 2026,2026-10-11
+D-1181,Halden Dairy,Food,Jonas Pike,Lost,92000,2024-11-22,01/17/2025
+D-1182,Juniper Dental Group,Health,Amara Nwosu,WON,"$127,000",2026-05-02,2026-08-31
+D-1183,Eastmere Schools,Education,Jonas Pike,Lost,"$159,000",02/09/2025,2025-07-05
+D-1184,Corvane Logistics,Logistics,Amara Nwosu,WON,51500,2025-11-23,2026-04-09
+D-1207,Ironleaf Power,Energy,Jonas Pike,Lost,"$160,000",2026-02-27,2026-05-06
+D-1185,Kestrel Freight,Logistics,Lucia Ferrer,Closed won,63000,2025-10-25,7 Mar 2026
+D-1186,Greywick Storage,Logistics,Lucia Ferrer,Lead,143000,08/29/2026,
+D-1187,Juniper Dental Group,Health,Amara Nwosu,Proposal sent,134000,2026-09-14,
+D-1188,Eastmere Schools,Education,Lucia Ferrer,Won,"97,000.00",2024-12-28,2025-03-22
+D-1189,Greywick Storage,Logistics,Lucia Ferrer,Closed lost,216000,28 Apr 2026,2026-08-03
+D-1190,Kestrel Freight,Logistics,Jonas Pike,Closed lost,162500,01/22/2025,06/09/2025
+D-1191,Dunmoor Energy Inc,Energy,Lucia Ferrer,Closed won,"326,500.00",2025-06-22,2025-11-01
+D-1192,Brightwater Clinics,Health,Amara Nwosu,WON,82500,26 Sep 2025,2025-12-29
+D-1193,Ironleaf Power,Energy,Lucia Ferrer,WON,"293,500.00",2026-02-01,25 Mar 2026
+D-1194,Greywick Storage,Logistics,Jonas Pike,Closed lost,194500,2025-05-05,07/05/2025
+D-1195,Ironleaf Power,Energy,Theo Lindgren,Closed lost,110500,02/09/2026,2026-06-27
+D-1196,Dunmoor energy ,Energy,Theo Lindgren,Closed won,"$318,500",2026-08-27,2026-09-25
+D-1197,Dunmoor Energy,Energy,Theo Lindgren,Closed lost,102500,11/14/2024,18 Feb 2025
+D-1198,Corvane Logistics,Logistics,Amara Nwosu,Closed won,"135,000.00",2026-08-18,09/11/2026
+D-1199,Alder & Finch Foods Inc.,Food,Amara Nwosu,Won,"$154,000",2026-03-07,2026-05-19
+D-1200,Juniper Dental Group,Health,Theo Lindgren,Lost,"61,500.00",2025-01-18,14 Jun 2025
+D-1201,Eastmere Schools,Education,Lucia Ferrer,WON,71000,2025-08-03,12/24/2025
+D-1202,Corvane Logistics,Logistics,Lucia Ferrer,Lost,"$83,000",2025-02-10,2025-05-10
+D-1203,Ironleaf Power,Energy,Lucia Ferrer,Won,53500,06/11/2026,2026-07-12
+D-1204,Halden Dairy,Food,Jonas Pike,Won,"$105,000",2026-09-04,2026-11-18
+D-1205,Ironleaf Power,Energy,Amara Nwosu,Closed won,193000,2025-03-11,2025-04-05
+D-1206,Brightwater Clinics,Health,Amara Nwosu,Lead,83000,2026-09-25,
+D-1207,Ironleaf Power,Energy,Jonas Pike,Lost,160000,2026-02-27,2026-05-06
+D-1208, KESTREL FREIGHT,Logistics,Lucia Ferrer,Won,"$52,500",2025-08-21,2025-11-14
+D-1209,Eastmere Schools,Education,Lucia Ferrer,Lost,"123,000.00",9 Dec 2025,04/19/2026
+D-1210,Larkfield College,Education,Lucia Ferrer,Closed lost,"$172,500",2025-11-30,2026-04-04
+D-1211,Alder & Finch Foods,Food,Amara Nwosu,WON,"$103,500",20 Apr 2025,2025-05-29
+D-1212,Kestrel Freight,Logistics,Theo Lindgren,Won,63000,2025-02-07,05/20/2025
+D-1213,Ironleaf Power,Energy,Theo Lindgren,WON,"$352,500",2025-06-08,2025-09-09
+D-1214,Juniper Dental Group,Health,Theo Lindgren,Closed lost,81000,2025-06-11,08/26/2025
+D-1215,"Brightwater  Clinics, LLC",Health,Theo Lindgren,Closed lost,171000,2025-06-02,2025-09-28
+D-1216,Brightwater Clinics,Health,Lucia Ferrer,Closed lost,78500,2026-07-07,10 Aug 2026
+D-1217,Halden Dairy,Food,Jonas Pike,Lost,"105,000.00",2026-02-24,05/07/2026
+D-1218,Larkfield College,Education,Lucia Ferrer,Closed won,289500,20 Nov 2025,29 Jan 2026
+D-1219,Juniper Dental Group,Health,Jonas Pike,Closed lost,51500,2024-12-12,2025-02-17
+D-1220,Eastmere Schools,Education,Jonas Pike,Lost,"$140,500",2025-12-12,2026-01-27
+D-1221,Dunmoor Energy,Energy,Amara Nwosu,Closed lost,62000,07/30/2026,2026-10-27
+D-1222,Corvane Logistics,Logistics,Jonas Pike,Won,115500,06/16/2026,16 Oct 2026
+D-1223,Greywick Storage,Logistics,Amara Nwosu,WON,"$141,000",2026-03-13,07/03/2026
+D-1224,Eastmere Schools,Education,Theo Lindgren,WON,"101,500.00",2026-02-24,2026-05-07
+D-1225,Greywick Storage,Logistics,Jonas Pike,Closed lost,159500,01/27/2025,03/25/2025
+D-1226,Halden Dairy,Food,Lucia Ferrer,Closed lost,33000,2025-09-18,11/01/2025
+D-1227,Alder & Finch Foods,Food,Theo Lindgren,Closed won,155500,2024-12-10,05/08/2025
+D-1228,Larkfield College,Education,Amara Nwosu,Lost,117500,2025-06-06,2025-08-16
+D-1229,Corvane Logistics,Logistics,Lucia Ferrer,WON,"$122,000",2025-12-28,05/17/2026
+D-1230,ALDER & FINCH FOODS,Food,Amara Nwosu,Lost,"75,000.00",2026-02-24,2026-04-16
+D-1231,Halden Dairy,Food,Jonas Pike,WON,"$46,000",6 Feb 2025,2025-07-03
+D-1232,Kestrel Freight,Logistics,Amara Nwosu,Won,133500,2026-09-22,10/19/2026
+D-1233,Alder & Finch Foods Inc.,Food,Lucia Ferrer,Closed won,"67,000.00",2025-02-20,31 Mar 2025
+D-1234,"Brightwater  Clinics, LLC",Health,Jonas Pike,Closed lost,146500,7 Feb 2026,2026-06-29
+D-1235,Corvane Logistics,Logistics,Jonas Pike,Lead,89000,30 Oct 2026,
+D-1236,Dunmoor energy ,Energy,Amara Nwosu,Won,"$241,000",2025-01-29,2025-05-14
+D-1237,Dunmoor Energy,Energy,Lucia Ferrer,Closed won,99000,10/09/2025,2025-11-09
+D-1238,Juniper Dental Group,Health,Lucia Ferrer,WON,92500,02/06/2026,2026-05-18
+D-1239,Halden Dairy,Food,Theo Lindgren,Lost,"105,500.00",2025-08-15,2025-11-03
+D-1240,Corvane Logistics,Logistics,Amara Nwosu,Lost,175500,08/07/2025,2025-10-25
+D-1241,Alder & Finch Foods,Food,Theo Lindgren,Lead,"$191,500",2026-09-17,
+D-1242,Kestrel Freight Ltd,Logistics,Amara Nwosu,Lost,127000,05/07/2026,2026-09-12
+D-1243,Brightwater clinics,Health,Amara Nwosu,Proposal,"$96,500",09/06/2026,
+D-1244,Alder & Finch Foods,Food,Jonas Pike,Won,"$57,500",2026-04-05,2026-06-24
+D-1245,Eastmere Schools,Education,Lucia Ferrer,Closed won,80000,2025-09-14,11/26/2025
+D-1246,Ironleaf Power,Energy,Lucia Ferrer,Closed won,91000,2025-12-14,03/20/2026
+D-1247,Brightwater Clinics,Health,Amara Nwosu,Closed lost,"$80,000",2025-12-24,2026-05-04
+D-1248,Eastmere Schools,Education,Theo Lindgren,Closed won,"$585,000",08/04/2025,10/07/2025
+D-1192,Brightwater Clinics,Health,Amara Nwosu,WON,82500,09/26/2025,29 Dec 2025
+D-1249,Juniper Dental Group,Health,Theo Lindgren,Won,115500,2024-12-13,2025-01-20
+D-1250,Juniper Dental Group,Health,Amara Nwosu,Closed lost,"$117,500",06/29/2026,15 Sep 2026
+D-1251, KESTREL FREIGHT,Logistics,Amara Nwosu,Closed lost,"$69,500",06/20/2025,8 Nov 2025
+D-1252,Corvane Logistics,Logistics,Jonas Pike,Lost,187000,11/12/2025,2026-03-25
+D-1253,Dunmoor energy ,Energy,Theo Lindgren,Lost,178000,29 Oct 2026,2026-11-23
+D-1254,Ironleaf Power,Energy,Jonas Pike,Lost,"125,500.00",08/04/2025,12/30/2025
+D-1255,Brightwater Clinics,Health,Jonas Pike,Lost,"43,000.00",2025-11-22,5 Apr 2026
+D-1256,Juniper Dental Group,Health,Theo Lindgren,WON,"56,000.00",02/05/2025,2025-07-04
+D-1257,Dunmoor Energy Inc,Energy,Theo Lindgren,Lost,200000,06/18/2026,2026-08-29
+D-1258,Eastmere Schools,Education,Amara Nwosu,WON,30000,2026-01-05,2026-03-20
+D-1259,Greywick Storage,Logistics,Amara Nwosu,Lost,143000,12/14/2025,2026-04-05
+D-1260,Kestrel Freight,Logistics,Theo Lindgren,Closed won,"$187,000",28 Nov 2025,03/05/2026
+D-1261,Greywick Storage,Logistics,Lucia Ferrer,Closed won,65000,20 Jun 2026,07/15/2026
+D-1262,Larkfield College,Education,Amara Nwosu,Lost,168000,24 Aug 2025,2025-12-24
+D-1283,Alder & Finch Foods,Food,Jonas Pike,Closed won,52500,2025-10-20,2025-12-06
+D-1263,Dunmoor energy ,Energy,Lucia Ferrer,Won,"$96,000",2024-12-22,04/11/2025
+D-1264,Kestrel Freight,Logistics,Amara Nwosu,Closed won,73000,01/25/2025,14 Mar 2025
+D-1265,Dunmoor Energy,Energy,Theo Lindgren,Lost,81500,2025-12-07,2026-05-02
+D-1266,Dunmoor energy ,Energy,Lucia Ferrer,Won,"$93,000",16 Jan 2025,17 May 2025
+D-1267,Dunmoor Energy,Energy,Amara Nwosu,Closed won,135000,2026-09-26,11/22/2026
+D-1268,Ironleaf Power,Energy,Lucia Ferrer,Closed lost,"$44,000",2025-08-23,19 Jan 2026
+D-1269,Ironleaf Power,Energy,Theo Lindgren,Closed lost,132500,2025-11-04,2025-12-09
+D-1270,Dunmoor Energy,Energy,Theo Lindgren,Lost,"73,000.00",2026-04-21,06/12/2026
+D-1271,Greywick Storage,Logistics,Lucia Ferrer,Lost,94500,03/25/2026,06/29/2026
+D-1272,Juniper Dental Group,Health,Theo Lindgren,Lead,"$152,500",19 Sep 2026,
+D-1273,Eastmere Schools,Education,Jonas Pike,Closed won,128500,6 Mar 2025,2025-06-25
+D-1274,Ironleaf Power,Energy,Amara Nwosu,Closed won,115500,14 May 2025,2025-08-07
+D-1275,Ironleaf Power,Energy,Jonas Pike,Won,"$113,500",2025-06-11,08/18/2025
+D-1276,Corvane Logistics,Logistics,Amara Nwosu,Closed lost,"$163,500",2025-02-21,07/10/2025
+D-1277,Juniper Dental Group,Health,Lucia Ferrer,Closed lost,"38,500.00",2025-02-26,2025-05-25
+D-1278,Alder & Finch Foods,Food,Theo Lindgren,Negotiation,"29,500.00",09/30/2026,
+D-1279,Ironleaf Power,Energy,Lucia Ferrer,Closed won,"113,500.00",05/10/2026,2026-07-14
+D-1280,Brightwater Clinics,Health,Amara Nwosu,Won,"82,000.00",11/24/2024,2025-03-24
+D-1281,Brightwater clinics,Health,Lucia Ferrer,WON,"$77,500",2026-06-26,8 Aug 2026
+D-1282,Corvane Logistics,Logistics,Lucia Ferrer,Closed lost,71000,2026-03-17,2026-05-14
+D-1283,Alder & Finch Foods Inc.,Food,Jonas Pike,Won,52500,2025-10-20,12/06/2025
+D-1284,Juniper Dental Group,Health,Theo Lindgren,Lead,"$24,500",10/29/2026,
+D-1285,Greywick Storage,Logistics,Lucia Ferrer,Closed lost,167500,2025-09-12,2025-12-10
+D-1286,Alder & Finch Foods,Food,Lucia Ferrer,Won,"$36,000",07/04/2025,2025-11-06
+D-1287,Alder & Finch Foods,Food,Jonas Pike,Closed lost,148000,2026-02-10,11 Apr 2026
+D-1288,Juniper Dental Group,Health,Lucia Ferrer,Negotiation,72500,10/10/2026,
+D-1289,Juniper Dental Group,Health,Lucia Ferrer,WON,"37,500.00",22 Feb 2025,07/10/2025
+D-1290,Halden Dairy,Food,Theo Lindgren,Closed lost,59000,2026-01-30,2026-06-06
+D-1901,Halden Dairy,Food,Jonas Pike,Closed won,,2026-02-11,2026-04-02
+D-1902,Corvane Logistics,Logistics,Theo Lindgren,Paused,"84,000.00",2026-03-19,
+D-1903,Eastmere Schools,Education,Amara Nwosu,Won,"$61,500",2026-07-08,2026-05-30
+D-1904,Ironleaf Power,Energy,Lucia Ferrer,Lost,47500,2025-09-02,31/02/2026
+,Greywick Storage,Logistics,Jonas Pike,Lead,"$22,000",10/14/2026,

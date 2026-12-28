@@ -1,0 +1,162 @@
+id: sales
+name: {en: Sales, es: Ventas}
+source: crm
+filters:
+  sector:
+    label: {en: Sector, es: Sector}
+    words: sector
+    options: SELECT DISTINCT sector AS value FROM deals ORDER BY value
+  owner:
+    label: {en: Salesperson, es: Vendedor}
+    options: SELECT DISTINCT owner AS value FROM deals ORDER BY value
+
+indicators:
+  - id: won_value
+    name: {en: Won so far this year, es: Ganado en lo que va del año}
+    definition:
+      en: The amount of every deal with the stage Won, counted in the year it closed. Deals agreed by word but not signed don't count.
+      es: El valor de todos los negocios en etapa Ganado, en el año en que se cerraron. Lo acordado de palabra y sin firmar no cuenta.
+    owner: Lucia Ferrer
+    unit: money
+    headline: true
+    better: up
+    target: {2025: 7600000, 2026: 8000000}
+    additive: true
+    trend: won_by_month
+    filters: [sector, owner]
+    sql: |
+      SELECT COALESCE(SUM(amount), 0) AS value
+      FROM deals
+      WHERE stage = 'won' AND closed_year = :year {{sector}} {{owner}}
+    output:
+      - {name: value, type: money, label: {en: Won, es: Ganado}}
+
+  - id: win_rate
+    name: {en: Win rate, es: Tasa de cierre}
+    definition:
+      en: Deals won divided by deals closed, won or lost. Open deals are left out.
+      es: Negocios ganados sobre negocios cerrados, ganados o perdidos. Los abiertos no entran.
+    owner: Lucia Ferrer
+    unit: percent
+    headline: true
+    better: up
+    target: {2025: 0.45, 2026: 0.45}
+    trend: win_rate_by_month
+    filters: [sector, owner]
+    sql: |
+      SELECT 1.0 * SUM(CASE WHEN stage = 'won' THEN 1 ELSE 0 END) / NULLIF(COUNT(*), 0) AS value
+      FROM deals
+      WHERE stage IN ('won', 'lost') AND closed_year = :year {{sector}} {{owner}}
+    output:
+      - {name: value, type: percent, label: {en: Win rate, es: Tasa de cierre}}
+
+  - id: won_by_month
+    name: {en: Won by month, es: Ganado por mes}
+    definition:
+      en: The amount won in each month, by closing date.
+      es: El valor ganado en cada mes, según la fecha de cierre.
+    owner: Lucia Ferrer
+    unit: money
+    filters: [sector, owner]
+    sql: |
+      SELECT c.month AS month, COALESCE(SUM(d.amount), 0) AS value
+      FROM calendar c
+      LEFT JOIN deals d
+        ON d.closed_year = c.year AND d.closed_month = c.month AND d.stage = 'won' {{sector: d.sector}} {{owner: d.owner}}
+      WHERE c.year = :year
+      GROUP BY c.month
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: money, label: {en: Won, es: Ganado}}
+
+  - id: win_rate_by_month
+    name: {en: Win rate through the year, es: Tasa de cierre a lo largo del año}
+    definition:
+      en: The win rate from January up to each month. It is calculated from the deals every time, never by averaging months.
+      es: La tasa de cierre desde enero hasta cada mes. Siempre se calcula desde los negocios, nunca promediando meses.
+    owner: Lucia Ferrer
+    unit: percent
+    filters: [sector, owner]
+    sql: |
+      SELECT c.month AS month, 1.0 * SUM(CASE WHEN d.stage = 'won' THEN 1 ELSE 0 END) / NULLIF(COUNT(d.id), 0) AS value
+      FROM calendar c
+      LEFT JOIN deals d
+        ON d.closed_year = c.year AND d.closed_month <= c.month AND d.stage IN ('won', 'lost') {{sector: d.sector}} {{owner: d.owner}}
+      WHERE c.year = :year
+      GROUP BY c.month
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: percent, label: {en: Win rate, es: Tasa de cierre}}
+
+  - id: pipeline_by_stage
+    name: {en: Open deals today, es: Negocios abiertos hoy}
+    definition:
+      en: Deals that haven't closed by the cut-off date, by stage. The year doesn't change this one.
+      es: Negocios sin cerrar en la fecha de corte, por etapa. El año no cambia esta cifra.
+    owner: Lucia Ferrer
+    unit: money
+    filters: [sector, owner]
+    sql: |
+      SELECT stage, COUNT(*) AS deals, SUM(amount) AS value
+      FROM deals
+      WHERE stage IN ('lead', 'proposal', 'negotiation') {{sector}} {{owner}}
+      GROUP BY stage
+      ORDER BY CASE stage WHEN 'lead' THEN 1 WHEN 'proposal' THEN 2 ELSE 3 END
+    output:
+      - {name: stage, type: text, words: stage, label: {en: Stage, es: Etapa}}
+      - {name: deals, type: number, label: {en: Deals, es: Negocios}}
+      - {name: value, type: money, label: {en: Amount, es: Valor}}
+
+  - id: won_by_sector
+    name: {en: Won by sector, es: Ganado por sector}
+    definition:
+      en: The amount won in the year, by the client's sector.
+      es: El valor ganado en el año, según el sector del cliente.
+    owner: Lucia Ferrer
+    unit: money
+    filters: [owner]
+    sql: |
+      SELECT sector, COUNT(*) AS deals, SUM(amount) AS value
+      FROM deals
+      WHERE stage = 'won' AND closed_year = :year {{owner}}
+      GROUP BY sector
+      ORDER BY value DESC, sector
+    output:
+      - {name: sector, type: text, words: sector, label: {en: Sector, es: Sector}}
+      - {name: deals, type: number, label: {en: Deals, es: Negocios}}
+      - {name: value, type: money, label: {en: Won, es: Ganado}}
+
+  - id: won_by_owner
+    name: {en: Won by salesperson, es: Ganado por vendedor}
+    definition:
+      en: The amount won in the year and the win rate of each salesperson.
+      es: El valor ganado en el año y la tasa de cierre de cada vendedor.
+    owner: Lucia Ferrer
+    unit: money
+    filters: [sector]
+    sql: |
+      SELECT owner,
+             SUM(CASE WHEN stage = 'won' THEN amount ELSE 0 END) AS value,
+             1.0 * SUM(CASE WHEN stage = 'won' THEN 1 ELSE 0 END) / COUNT(*) AS win_rate
+      FROM deals
+      WHERE stage IN ('won', 'lost') AND closed_year = :year {{sector}}
+      GROUP BY owner
+      ORDER BY value DESC, owner
+    output:
+      - {name: owner, type: text, label: {en: Salesperson, es: Vendedor}}
+      - {name: value, type: money, label: {en: Won, es: Ganado}}
+      - {name: win_rate, type: percent, label: {en: Win rate, es: Tasa de cierre}}
+
+checks:
+  - id: won_value_2026
+    name: {en: Won in 2026, es: Ganado en 2026}
+    report_name: {en: CRM report “Won this year”, es: Reporte del CRM «Won this year»}
+    report: crm_won_2026.csv
+    unit: money
+    note_words: stage
+    # Every deal is returned, so a record that is only in the report still shows its stage here.
+    sql: |
+      SELECT id, CASE WHEN stage = 'won' AND closed_year = 2026 THEN amount ELSE NULL END AS value, stage AS note
+      FROM deals

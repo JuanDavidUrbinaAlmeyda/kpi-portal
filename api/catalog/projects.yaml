@@ -1,0 +1,195 @@
+id: projects
+name: {en: Projects, es: Proyectos}
+source: ledger
+filters:
+  sector:
+    label: {en: Sector, es: Sector}
+    words: sector
+    options: SELECT DISTINCT sector AS value FROM projects ORDER BY value
+  manager:
+    label: {en: Manager, es: Responsable}
+    options: SELECT DISTINCT manager AS value FROM projects ORDER BY value
+
+indicators:
+  - id: margin
+    name: {en: Gross margin, es: Margen bruto}
+    definition:
+      en: What is left of each invoiced dollar after the project's direct costs, for the invoices and costs of the year.
+      es: Lo que queda de cada dólar facturado después de los costos directos del proyecto, con las facturas y los costos del año.
+    owner: Ben Whitaker
+    unit: percent
+    headline: true
+    better: up
+    target: {2025: 0.23, 2026: 0.24}
+    trend: margin_by_month
+    filters: [sector, manager]
+    sql: |
+      SELECT 1.0 * (i.total - c.total) / NULLIF(i.total, 0) AS value
+      FROM (SELECT SUM(x.amount) AS total FROM project_invoices x JOIN projects p ON p.id = x.project_id
+            WHERE x.year = :year {{sector: p.sector}} {{manager: p.manager}}) i
+      CROSS JOIN (SELECT SUM(x.amount) AS total FROM project_costs x JOIN projects p ON p.id = x.project_id
+            WHERE x.year = :year {{sector: p.sector}} {{manager: p.manager}}) c
+    output:
+      - {name: value, type: percent, label: {en: Gross margin, es: Margen bruto}}
+
+  - id: on_time
+    name: {en: Delivered on time, es: Entregados a tiempo}
+    definition:
+      en: Projects finished on or before their due date, out of all the projects finished in the year.
+      es: Proyectos terminados en su fecha de entrega o antes, sobre todos los terminados en el año.
+    owner: Ines Duarte
+    unit: percent
+    headline: true
+    better: up
+    target: {2025: 0.7, 2026: 0.7}
+    trend: on_time_by_month
+    filters: [sector, manager]
+    sql: |
+      SELECT 1.0 * SUM(on_time) / NULLIF(COUNT(*), 0) AS value
+      FROM projects
+      WHERE finished_year = :year {{sector}} {{manager}}
+    output:
+      - {name: value, type: percent, label: {en: On time, es: A tiempo}}
+
+  - id: margin_by_month
+    name: {en: Margin through the year, es: Margen a lo largo del año}
+    definition:
+      en: The gross margin from January up to each month, calculated from the invoices and costs themselves.
+      es: El margen bruto desde enero hasta cada mes, calculado desde las facturas y los costos.
+    owner: Ben Whitaker
+    unit: percent
+    filters: [sector, manager]
+    sql: |
+      SELECT m.month AS month, 1.0 * (SUM(m.invoiced) - SUM(m.cost)) / NULLIF(SUM(m.invoiced), 0) AS value
+      FROM (SELECT c.month AS month, x.amount AS invoiced, 0 AS cost
+            FROM calendar c JOIN project_invoices x ON x.year = c.year AND x.month <= c.month JOIN projects p ON p.id = x.project_id
+            WHERE c.year = :year {{sector: p.sector}} {{manager: p.manager}}
+            UNION ALL
+            SELECT c.month AS month, 0 AS invoiced, x.amount AS cost
+            FROM calendar c JOIN project_costs x ON x.year = c.year AND x.month <= c.month JOIN projects p ON p.id = x.project_id
+            WHERE c.year = :year {{sector: p.sector}} {{manager: p.manager}}) m
+      GROUP BY m.month
+      ORDER BY m.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: percent, label: {en: Gross margin, es: Margen bruto}}
+
+  - id: on_time_by_month
+    name: {en: On time through the year, es: A tiempo a lo largo del año}
+    definition:
+      en: The share of projects delivered on time from January up to each month.
+      es: La parte de proyectos entregados a tiempo desde enero hasta cada mes.
+    owner: Ines Duarte
+    unit: percent
+    filters: [sector, manager]
+    sql: |
+      SELECT c.month AS month, 1.0 * SUM(p.on_time) / NULLIF(COUNT(p.id), 0) AS value
+      FROM calendar c
+      LEFT JOIN projects p ON p.finished_year = c.year AND p.finished_month <= c.month {{sector: p.sector}} {{manager: p.manager}}
+      WHERE c.year = :year
+      GROUP BY c.month
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: percent, label: {en: On time, es: A tiempo}}
+
+  - id: invoiced_and_cost
+    name: {en: Invoiced and spent, es: Facturado y gastado}
+    definition:
+      en: What was invoiced and what was spent on projects in each month.
+      es: Lo facturado y lo gastado en proyectos en cada mes.
+    owner: Ben Whitaker
+    unit: money
+    filters: [sector, manager]
+    sql: |
+      SELECT c.month AS month,
+             (SELECT COALESCE(SUM(x.amount), 0) FROM project_invoices x JOIN projects p ON p.id = x.project_id
+              WHERE x.year = c.year AND x.month = c.month {{sector: p.sector}} {{manager: p.manager}}) AS invoiced,
+             (SELECT COALESCE(SUM(x.amount), 0) FROM project_costs x JOIN projects p ON p.id = x.project_id
+              WHERE x.year = c.year AND x.month = c.month {{sector: p.sector}} {{manager: p.manager}}) AS cost
+      FROM calendar c
+      WHERE c.year = :year
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: invoiced, type: money, label: {en: Invoiced, es: Facturado}}
+      - {name: cost, type: money, label: {en: Spent, es: Gastado}}
+
+  - id: spent_and_progress
+    name: {en: Budget used against progress, es: Presupuesto usado frente al avance}
+    definition:
+      en: For each project with movement in the year, the share of its budget already spent and the share of its contract already invoiced, both up to the end of that year. Above the line, money runs faster than the work.
+      es: Para cada proyecto con movimiento en el año, la parte del presupuesto ya gastada y la parte del contrato ya facturada, ambas hasta el cierre de ese año. Por encima de la línea, el dinero va más rápido que la obra.
+    owner: Ines Duarte
+    unit: percent
+    filters: [sector, manager]
+    sql: |
+      SELECT p.id AS id, p.name AS name, p.manager AS manager, p.budget AS budget, c.total AS cost,
+             1.0 * i.total / p.contract AS progress, 1.0 * c.total / p.budget AS spent
+      FROM projects p
+      JOIN (SELECT project_id, SUM(amount) AS total, MAX(year) AS last_year FROM project_invoices WHERE year <= :year GROUP BY project_id) i
+        ON i.project_id = p.id
+      JOIN (SELECT project_id, SUM(amount) AS total FROM project_costs WHERE year <= :year GROUP BY project_id) c
+        ON c.project_id = p.id
+      WHERE i.last_year = :year {{sector: p.sector}} {{manager: p.manager}}
+      ORDER BY 1.0 * c.total / p.budget - 1.0 * i.total / p.contract DESC, p.id
+    output:
+      - {name: id, type: text, label: {en: Code, es: Código}}
+      - {name: name, type: text, label: {en: Project, es: Proyecto}}
+      - {name: manager, type: text, label: {en: Manager, es: Responsable}}
+      - {name: budget, type: money, label: {en: Budget, es: Presupuesto}}
+      - {name: cost, type: money, label: {en: Spent, es: Gastado}}
+      - {name: progress, type: percent, label: {en: Progress, es: Avance}}
+      - {name: spent, type: percent, label: {en: Budget used, es: Presupuesto usado}}
+
+  - id: cost_by_category
+    name: {en: Where the money goes, es: En qué se gasta}
+    definition:
+      en: The direct costs of the year by category.
+      es: Los costos directos del año por categoría.
+    owner: Ben Whitaker
+    unit: money
+    filters: [sector, manager]
+    sql: |
+      SELECT x.category AS category, SUM(x.amount) AS value
+      FROM project_costs x JOIN projects p ON p.id = x.project_id
+      WHERE x.year = :year {{sector: p.sector}} {{manager: p.manager}}
+      GROUP BY x.category
+      ORDER BY value DESC, category
+    output:
+      - {name: category, type: text, words: category, label: {en: Category, es: Categoría}}
+      - {name: value, type: money, label: {en: Spent, es: Gastado}}
+
+  - id: margin_by_sector
+    name: {en: Margin by sector, es: Margen por sector}
+    definition:
+      en: The gross margin of the year for each client sector, calculated from its own invoices and costs.
+      es: El margen bruto del año para cada sector de cliente, calculado desde sus propias facturas y costos.
+    owner: Ben Whitaker
+    unit: percent
+    filters: [manager]
+    sql: |
+      SELECT i.sector AS sector, i.total AS invoiced, 1.0 * (i.total - c.total) / NULLIF(i.total, 0) AS value
+      FROM (SELECT p.sector AS sector, SUM(x.amount) AS total FROM project_invoices x JOIN projects p ON p.id = x.project_id
+            WHERE x.year = :year {{manager: p.manager}} GROUP BY p.sector) i
+      JOIN (SELECT p.sector AS sector, SUM(x.amount) AS total FROM project_costs x JOIN projects p ON p.id = x.project_id
+            WHERE x.year = :year {{manager: p.manager}} GROUP BY p.sector) c ON c.sector = i.sector
+      ORDER BY value DESC, i.sector
+    output:
+      - {name: sector, type: text, words: sector, label: {en: Sector, es: Sector}}
+      - {name: invoiced, type: money, label: {en: Invoiced, es: Facturado}}
+      - {name: value, type: percent, label: {en: Gross margin, es: Margen bruto}}
+
+checks:
+  - id: cost_2026
+    name: {en: Spent in 2026, es: Gastado en 2026}
+    report_name: {en: Ledger closing report, es: Reporte de cierre del libro}
+    report: ledger_cost_2026.csv
+    unit: money
+    sql: SELECT project_id AS id, SUM(amount) AS value, NULL AS note FROM project_costs WHERE year = 2026 GROUP BY project_id
+  - id: invoiced_2026
+    name: {en: Invoiced in 2026, es: Facturado en 2026}
+    report_name: {en: Ledger invoice report, es: Reporte de facturas del libro}
+    report: ledger_invoiced_2026.csv
+    unit: money
+    sql: SELECT project_id AS id, SUM(amount) AS value, NULL AS note FROM project_invoices WHERE year = 2026 GROUP BY project_id

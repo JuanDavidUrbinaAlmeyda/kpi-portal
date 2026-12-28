@@ -1,0 +1,160 @@
+id: safety
+name: {en: Safety, es: Seguridad}
+source: safety
+filters:
+  site:
+    label: {en: Site, es: Sede}
+    options: SELECT DISTINCT site AS value FROM site_hours ORDER BY value
+  kind:
+    label: {en: Type, es: Tipo}
+    words: kind
+    options: SELECT DISTINCT kind AS value FROM incidents ORDER BY value
+
+indicators:
+  - id: incident_rate
+    name: {en: Incident rate, es: Tasa de incidentes}
+    definition:
+      en: Recordable incidents for every 200,000 hours worked, which is about what 100 people work in a year.
+      es: Incidentes registrables por cada 200.000 horas trabajadas, más o menos lo que trabajan 100 personas en un año.
+    owner: Omar Haddad
+    unit: decimal
+    headline: true
+    better: down
+    target: {2025: 6, 2026: 4}
+    trend: rate_by_month
+    filters: [site, kind]
+    sql: |
+      SELECT 200000.0 * i.total / NULLIF(h.total, 0) AS value
+      FROM (SELECT COALESCE(SUM(recordable), 0) AS total FROM incidents WHERE year = :year {{site}} {{kind}}) i
+      CROSS JOIN (SELECT SUM(hours) AS total FROM site_hours WHERE year = :year {{site}}) h
+    output:
+      - {name: value, type: decimal, label: {en: Rate, es: Tasa}}
+
+  - id: lost_days
+    name: {en: Days lost to injuries, es: Días perdidos por lesiones}
+    definition:
+      en: Working days missed because of an incident, counted in the year it happened.
+      es: Días de trabajo perdidos por un incidente, contados en el año en que ocurrió.
+    owner: Omar Haddad
+    unit: number
+    headline: true
+    better: down
+    target: {2025: 60, 2026: 36}
+    additive: true
+    trend: lost_days_by_month
+    filters: [site, kind]
+    sql: |
+      SELECT COALESCE(SUM(lost_days), 0) AS value
+      FROM incidents
+      WHERE year = :year {{site}} {{kind}}
+    output:
+      - {name: value, type: number, label: {en: Days, es: Días}}
+
+  - id: rate_by_month
+    name: {en: Incident rate through the year, es: Tasa de incidentes a lo largo del año}
+    definition:
+      en: The incident rate from January up to each month, calculated from the incidents and the hours.
+      es: La tasa de incidentes desde enero hasta cada mes, calculada desde los incidentes y las horas.
+    owner: Omar Haddad
+    unit: decimal
+    filters: [site, kind]
+    sql: |
+      SELECT c.month AS month,
+             200000.0 * (SELECT COALESCE(SUM(i.recordable), 0) FROM incidents i WHERE i.year = c.year AND i.month <= c.month {{site: i.site}} {{kind: i.kind}})
+               / NULLIF((SELECT SUM(h.hours) FROM site_hours h WHERE h.year = c.year AND h.month <= c.month {{site: h.site}}), 0) AS value
+      FROM calendar c
+      WHERE c.year = :year
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: decimal, label: {en: Rate, es: Tasa}}
+
+  - id: lost_days_by_month
+    name: {en: Days lost by month, es: Días perdidos por mes}
+    definition:
+      en: Working days missed because of the incidents of each month.
+      es: Días de trabajo perdidos por los incidentes de cada mes.
+    owner: Omar Haddad
+    unit: number
+    filters: [site, kind]
+    sql: |
+      SELECT c.month AS month, COALESCE(SUM(i.lost_days), 0) AS value
+      FROM calendar c
+      LEFT JOIN incidents i ON i.year = c.year AND i.month = c.month {{site: i.site}} {{kind: i.kind}}
+      WHERE c.year = :year
+      GROUP BY c.month
+      ORDER BY c.month
+    output:
+      - {name: month, type: month, label: {en: Month, es: Mes}}
+      - {name: value, type: number, label: {en: Days, es: Días}}
+
+  - id: incidents_by_time
+    name: {en: When incidents happen, es: Cuándo ocurren los incidentes}
+    definition:
+      en: Every reported incident, recordable or not, by weekday and time of day.
+      es: Todos los incidentes reportados, registrables o no, por día de la semana y hora.
+    owner: Omar Haddad
+    unit: number
+    filters: [site, kind]
+    sql: |
+      SELECT weekday, CASE WHEN hour < 9 THEN 1 WHEN hour < 12 THEN 2 WHEN hour < 15 THEN 3 WHEN hour < 18 THEN 4 ELSE 5 END AS slot, COUNT(*) AS value
+      FROM incidents
+      WHERE year = :year {{site}} {{kind}}
+      GROUP BY weekday, slot
+      ORDER BY weekday, slot
+    output:
+      - {name: weekday, type: text, words: weekday, label: {en: Day, es: Día}}
+      - {name: slot, type: text, words: slot, label: {en: Time, es: Hora}}
+      - {name: value, type: number, label: {en: Incidents, es: Incidentes}}
+
+  - id: incidents_by_site
+    name: {en: Incidents by site, es: Incidentes por sede}
+    definition:
+      en: Every reported incident and the days lost at each site.
+      es: Todos los incidentes reportados y los días perdidos en cada sede.
+    owner: Omar Haddad
+    unit: number
+    filters: [kind]
+    sql: |
+      SELECT site, COUNT(*) AS value, SUM(lost_days) AS lost_days
+      FROM incidents
+      WHERE year = :year {{kind}}
+      GROUP BY site
+      ORDER BY value DESC, site
+    output:
+      - {name: site, type: text, label: {en: Site, es: Sede}}
+      - {name: value, type: number, label: {en: Incidents, es: Incidentes}}
+      - {name: lost_days, type: number, label: {en: Days lost, es: Días perdidos}}
+
+  - id: incidents_by_kind
+    name: {en: Incidents by type, es: Incidentes por tipo}
+    definition:
+      en: Every reported incident and the days lost for each type.
+      es: Todos los incidentes reportados y los días perdidos por cada tipo.
+    owner: Omar Haddad
+    unit: number
+    filters: [site]
+    sql: |
+      SELECT kind, COUNT(*) AS value, SUM(lost_days) AS lost_days
+      FROM incidents
+      WHERE year = :year {{site}}
+      GROUP BY kind
+      ORDER BY value DESC, kind
+    output:
+      - {name: kind, type: text, words: kind, label: {en: Type, es: Tipo}}
+      - {name: value, type: number, label: {en: Incidents, es: Incidentes}}
+      - {name: lost_days, type: number, label: {en: Days lost, es: Días perdidos}}
+
+checks:
+  - id: lost_days_2026
+    name: {en: Days lost in 2026, es: Días perdidos en 2026}
+    report_name: {en: Safety log summary, es: Resumen del registro de seguridad}
+    report: safety_lost_days_2026.csv
+    unit: number
+    sql: SELECT id, lost_days AS value, NULL AS note FROM incidents WHERE year = 2026 AND lost_days > 0
+  - id: hours_2026
+    name: {en: Hours worked in 2026, es: Horas trabajadas en 2026}
+    report_name: {en: Timesheet totals by site, es: Totales de horas por sede}
+    report: safety_hours_2026.csv
+    unit: number
+    sql: SELECT site AS id, SUM(hours) AS value, NULL AS note FROM site_hours WHERE year = 2026 GROUP BY site

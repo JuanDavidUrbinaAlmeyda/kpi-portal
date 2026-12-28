@@ -1,0 +1,1753 @@
+{
+ "exported": "2026-12-01",
+ "sites": [
+  {
+   "site": "Northgate",
+   "hours": [
+    {
+     "month": "2025-01",
+     "hours": 13440
+    },
+    {
+     "month": "2025-02",
+     "hours": 13850
+    },
+    {
+     "month": "2025-03",
+     "hours": 14570
+    },
+    {
+     "month": "2025-04",
+     "hours": 13340
+    },
+    {
+     "month": "2025-05",
+     "hours": 13000
+    },
+    {
+     "month": "2025-06",
+     "hours": "13,610"
+    },
+    {
+     "month": "2025-07",
+     "hours": 14020
+    },
+    {
+     "month": "2025-08",
+     "hours": 12830
+    },
+    {
+     "month": "2025-09",
+     "hours": 14300
+    },
+    {
+     "month": "2025-10",
+     "hours": 13700
+    },
+    {
+     "month": "2025-11",
+     "hours": 14840
+    },
+    {
+     "month": "2025-12",
+     "hours": 13430
+    },
+    {
+     "month": "2026-01",
+     "hours": 16000
+    },
+    {
+     "month": "2026-02",
+     "hours": 15630
+    },
+    {
+     "month": "2026-03",
+     "hours": 14260
+    },
+    {
+     "month": "2026-04",
+     "hours": 15890
+    },
+    {
+     "month": "2026-05",
+     "hours": 13770
+    },
+    {
+     "month": "2026-06",
+     "hours": "16,010"
+    },
+    {
+     "month": "2026-07",
+     "hours": 15560
+    },
+    {
+     "month": "2026-08",
+     "hours": 16310
+    },
+    {
+     "month": "2026-09",
+     "hours": 15470
+    },
+    {
+     "month": "2026-10",
+     "hours": 14520
+    },
+    {
+     "month": "2026-11",
+     "hours": 14270
+    }
+   ],
+   "events": [
+    {
+     "ref": "INC-0002",
+     "when": "2026-02-10 22:15",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0003",
+     "when": "02/05/2025 04:50 PM",
+     "type": "Strain",
+     "recordable": true,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0006",
+     "when": "10/13/2025 10:05 AM",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0024",
+     "when": "2026-10-08 07:55",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0025",
+     "when": "2025-02-06 11:35",
+     "type": "Fall",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0026",
+     "when": "2026-02-05 11:25",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0027",
+     "when": "2026-06-09 07:35",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0028",
+     "when": "09/25/2026 09:55 AM",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0030",
+     "when": "2025-10-17 08:55",
+     "type": "Vehicle",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0032",
+     "when": "2026-10-16 12:25",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0035",
+     "when": "02/24/2026 04:05 PM",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0038",
+     "when": "2025-06-13 15:20",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0043",
+     "when": "2026-09-28 13:20",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0045",
+     "when": "2026-03-28 15:05",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0046",
+     "when": "2025-02-13 12:20",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0047",
+     "when": "10/13/2026 03:50 PM",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0049",
+     "when": "2025-02-12 09:05",
+     "type": "Strain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0051",
+     "when": "07/01/2026 01:20 PM",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0052",
+     "when": "2026-11-17 07:15",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0053",
+     "when": "2025-12-18 09:10",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0055",
+     "when": "2025-04-16 14:05",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0056",
+     "when": "2026-02-02 16:00",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0058",
+     "when": "2026-11-11 17:55",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 3
+    },
+    {
+     "ref": "INC-0063",
+     "when": "2026-06-23 14:30",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0068",
+     "when": "2026-03-10 15:25",
+     "type": "Sprain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0078",
+     "when": "03/12/2025 08:00 AM",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0079",
+     "when": "2025-07-24 16:10",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 3
+    },
+    {
+     "ref": "INC-0084",
+     "when": "08/04/2026 08:15 AM",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0086",
+     "when": "2025-04-11 14:30",
+     "type": "Electric shock",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0090",
+     "when": "04/27/2026 04:25 PM",
+     "type": "Electric shock",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0092",
+     "when": "02/27/2026 03:25 PM",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0093",
+     "when": "2026-04-28 15:20",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0104",
+     "when": "2025-12-01 15:05",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0107",
+     "when": "2026-10-02 16:35",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0111",
+     "when": "2026-09-30 15:30",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0113",
+     "when": "08/21/2025 04:10 PM",
+     "type": "Strain",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0114",
+     "when": "10/31/2025 02:05 PM",
+     "type": "Slip or fall",
+     "recordable": true,
+     "lost_days": 2
+    },
+    {
+     "ref": "INC-0120",
+     "when": "2025-10-16 15:25",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0123",
+     "when": "2025-04-28 15:15",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0126",
+     "when": "2026-06-12 15:20",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0127",
+     "when": "2026-10-16 09:45",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0133",
+     "when": "2025-05-26 17:10",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0136",
+     "when": "2026-04-07 09:50",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0139",
+     "when": "2025-04-07 08:10",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0140",
+     "when": "2025-07-16 10:15",
+     "type": "Slip or fall",
+     "recordable": true,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0141",
+     "when": "2026-06-26 16:00",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0142",
+     "when": "2025-04-11 09:35",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0145",
+     "when": "05/05/2025 02:00 PM",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0147",
+     "when": "2026-11-24 15:10",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0148",
+     "when": "07/23/2026 08:55 AM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0152",
+     "when": "2025-06-13 15:35",
+     "type": "Sprain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0136",
+     "when": "2026-04-07 09:50",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0114",
+     "when": "10/31/2025 02:05 PM",
+     "type": "Slip or fall",
+     "recordable": true,
+     "lost_days": 2
+    }
+   ]
+  },
+  {
+   "site": "Harbor Yard",
+   "hours": [
+    {
+     "month": "2025-01",
+     "hours": 12800
+    },
+    {
+     "month": "2025-02",
+     "hours": 12410
+    },
+    {
+     "month": "2025-03",
+     "hours": 10640
+    },
+    {
+     "month": "2025-04",
+     "hours": "11,840"
+    },
+    {
+     "month": "2025-05",
+     "hours": 12810
+    },
+    {
+     "month": "2025-06",
+     "hours": 11980
+    },
+    {
+     "month": "2025-07",
+     "hours": 10680
+    },
+    {
+     "month": "2025-08",
+     "hours": "12,810"
+    },
+    {
+     "month": "2025-09",
+     "hours": 11270
+    },
+    {
+     "month": "2025-10",
+     "hours": 10820
+    },
+    {
+     "month": "2025-11",
+     "hours": 12550
+    },
+    {
+     "month": "2025-12",
+     "hours": 11440
+    },
+    {
+     "month": "2026-01",
+     "hours": 11550
+    },
+    {
+     "month": "2026-02",
+     "hours": 13240
+    },
+    {
+     "month": "2026-03",
+     "hours": 11770
+    },
+    {
+     "month": "2026-04",
+     "hours": "11,820"
+    },
+    {
+     "month": "2026-05",
+     "hours": 12480
+    },
+    {
+     "month": "2026-06",
+     "hours": 11260
+    },
+    {
+     "month": "2026-07",
+     "hours": 13010
+    },
+    {
+     "month": "2026-08",
+     "hours": 11620
+    },
+    {
+     "month": "2026-09",
+     "hours": 11240
+    },
+    {
+     "month": "2026-10",
+     "hours": 12920
+    },
+    {
+     "month": "2026-11",
+     "hours": "12,490"
+    }
+   ],
+   "events": [
+    {
+     "ref": "INC-0009",
+     "when": "2025-03-18 17:00",
+     "type": "Vehicle",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0013",
+     "when": "2026-05-05 13:25",
+     "type": "Sprain",
+     "recordable": "yes",
+     "lost_days": 7
+    },
+    {
+     "ref": "INC-0014",
+     "when": "2026-04-30 17:40",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0016",
+     "when": "06/09/2025 02:05 PM",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0018",
+     "when": "2025-05-20 12:20",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0022",
+     "when": "2026-10-09 16:10",
+     "type": "Electric shock",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0023",
+     "when": "2026-01-24 17:15",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0036",
+     "when": "06/09/2025 02:05 PM",
+     "type": "Laceration",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0050",
+     "when": "2026-03-11 09:35",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0060",
+     "when": "2026-04-06 07:40",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0064",
+     "when": "2025-04-25 10:55",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0070",
+     "when": "05/31/2025 05:20 PM",
+     "type": "Strain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0074",
+     "when": "2025-12-24 10:40",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0080",
+     "when": "07/20/2026 11:20 AM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0082",
+     "when": "10/21/2026 05:05 PM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0087",
+     "when": "01/05/2026 10:45 AM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0088",
+     "when": "2025-12-12 09:00",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0091",
+     "when": "08/21/2025 11:25 AM",
+     "type": "Cut",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0095",
+     "when": "02/12/2025 08:40 PM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0098",
+     "when": "2025-04-18 15:40",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0099",
+     "when": "2025-09-25 10:50",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0101",
+     "when": "2026-04-15 18:00",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0105",
+     "when": "07/22/2026 01:25 PM",
+     "type": "Laceration",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0112",
+     "when": "05/28/2025 07:25 AM",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0116",
+     "when": "2025-07-21 16:20",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0122",
+     "when": "2025-04-07 08:55",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0124",
+     "when": "2026-06-03 13:45",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0125",
+     "when": "07/24/2025 05:05 PM",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 5
+    },
+    {
+     "ref": "INC-0130",
+     "when": "2025-03-12 17:20",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0132",
+     "when": "08/22/2025 04:10 PM",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0135",
+     "when": "2025-11-06 17:25",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0137",
+     "when": "2026-05-26 15:55",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0143",
+     "when": "2025-04-26 17:30",
+     "type": "Sprain",
+     "recordable": true,
+     "lost_days": 3
+    },
+    {
+     "ref": "INC-0144",
+     "when": "2025-02-12 08:40",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0150",
+     "when": "2025-04-04 08:10",
+     "type": "Sprain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0151",
+     "when": "03/04/2025 04:30 PM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0155",
+     "when": "08/05/2025 05:10 PM",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0161",
+     "when": "08/31/2026 10:40 PM",
+     "type": "Strain",
+     "recordable": true,
+     "lost_days": 7
+    },
+    {
+     "ref": "INC-0162",
+     "when": "09/02/2026 03:35 PM",
+     "type": "Electrical",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0163",
+     "when": "2025-06-02 16:00",
+     "type": "Electrical",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0167",
+     "when": "09/16/2025 01:25 PM",
+     "type": "Slip or fall",
+     "recordable": true,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0169",
+     "when": "2025-02-13 10:10",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0170",
+     "when": "10/07/2025 09:45 AM",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0171",
+     "when": "2025-09-17 08:55",
+     "type": "Slip or fall",
+     "recordable": "yes",
+     "lost_days": 5
+    },
+    {
+     "ref": "INC-0162",
+     "when": "09/02/2026 03:35 PM",
+     "type": "Electrical",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0125",
+     "when": "07/24/2025 05:05 PM",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 5
+    }
+   ]
+  },
+  {
+   "site": "Mill Road",
+   "hours": [
+    {
+     "month": "2025-01",
+     "hours": 10200
+    },
+    {
+     "month": "2025-02",
+     "hours": 9520
+    },
+    {
+     "month": "2025-03",
+     "hours": 8670
+    },
+    {
+     "month": "2025-04",
+     "hours": 9130
+    },
+    {
+     "month": "2025-05",
+     "hours": 9920
+    },
+    {
+     "month": "2025-06",
+     "hours": 8860
+    },
+    {
+     "month": "2025-07",
+     "hours": 8970
+    },
+    {
+     "month": "2025-08",
+     "hours": 8970
+    },
+    {
+     "month": "2025-09",
+     "hours": 10330
+    },
+    {
+     "month": "2025-10",
+     "hours": 9930
+    },
+    {
+     "month": "2025-11",
+     "hours": 9190
+    },
+    {
+     "month": "2025-12",
+     "hours": 9610
+    },
+    {
+     "month": "2026-01",
+     "hours": "10,170"
+    },
+    {
+     "month": "2026-02",
+     "hours": 10300
+    },
+    {
+     "month": "2026-03",
+     "hours": 9220
+    },
+    {
+     "month": "2026-04",
+     "hours": 9330
+    },
+    {
+     "month": "2026-05",
+     "hours": 10110
+    },
+    {
+     "month": "2026-06",
+     "hours": "10,650"
+    },
+    {
+     "month": "2026-07",
+     "hours": 9860
+    },
+    {
+     "month": "2026-08",
+     "hours": 10270
+    },
+    {
+     "month": "2026-09",
+     "hours": 10950
+    },
+    {
+     "month": "2026-10",
+     "hours": 10340
+    },
+    {
+     "month": "2026-11",
+     "hours": 9450
+    }
+   ],
+   "events": [
+    {
+     "ref": "INC-0004",
+     "when": "09/07/2026 04:10 PM",
+     "type": "Laceration",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0007",
+     "when": "08/04/2025 10:20 AM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0012",
+     "when": "06/09/2025 11:40 AM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0017",
+     "when": "2025-04-25 16:45",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0020",
+     "when": "2025-03-03 12:30",
+     "type": "Vehicle",
+     "recordable": true,
+     "lost_days": 1
+    },
+    {
+     "ref": "INC-0021",
+     "when": "2026-11-17 10:50",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0033",
+     "when": "2026-10-28 09:00",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0034",
+     "when": "2025-10-29 12:10",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0040",
+     "when": "2026-02-19 08:20",
+     "type": "Strain",
+     "recordable": "yes",
+     "lost_days": 1
+    },
+    {
+     "ref": "INC-0042",
+     "when": "02/16/2026 04:55 PM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0044",
+     "when": "2025-09-25 16:15",
+     "type": "Sprain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0048",
+     "when": "05/28/2025 05:20 PM",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0057",
+     "when": "2026-11-05 14:20",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0059",
+     "when": "11/15/2025 03:50 PM",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0066",
+     "when": "2026-03-30 18:40",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0067",
+     "when": "2025-10-23 14:25",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0069",
+     "when": "2026-01-16 14:55",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0071",
+     "when": "2025-09-01 16:40",
+     "type": "Fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0076",
+     "when": "2026-10-03 10:05",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0094",
+     "when": "2026-09-03 14:10",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0108",
+     "when": "2025-03-03 15:40",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0109",
+     "when": "2026-01-20 17:20",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0118",
+     "when": "2026-08-21 08:10",
+     "type": "Slip or fall",
+     "recordable": "yes",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0121",
+     "when": "2025-09-11 10:20",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0128",
+     "when": "2025-10-07 14:00",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0129",
+     "when": "2026-06-05 11:45",
+     "type": "Laceration",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0138",
+     "when": "03/15/2025 05:00 PM",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0146",
+     "when": "2026-06-15 16:45",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0153",
+     "when": "2026-09-05 16:40",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0154",
+     "when": "03/31/2025 12:20 PM",
+     "type": "Vehicle",
+     "recordable": "yes",
+     "lost_days": 2
+    },
+    {
+     "ref": "INC-0156",
+     "when": "2026-05-04 16:20",
+     "type": "Strain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0158",
+     "when": "2025-01-17 16:50",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0159",
+     "when": "2026-01-27 20:00",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0165",
+     "when": "2025-12-20 20:55",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0166",
+     "when": "12/25/2025 03:10 PM",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0168",
+     "when": "2026-03-11 13:10",
+     "type": "Sprain",
+     "recordable": "yes",
+     "lost_days": 2
+    },
+    {
+     "ref": "INC-0129",
+     "when": "2026-06-05 11:45",
+     "type": "Laceration",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0902",
+     "when": "2026-09-17 10:20",
+     "type": "Other",
+     "recordable": "no",
+     "lost_days": 0
+    }
+   ]
+  },
+  {
+   "site": "Easton",
+   "hours": [
+    {
+     "month": "2025-01",
+     "hours": 8190
+    },
+    {
+     "month": "2025-02",
+     "hours": 7840
+    },
+    {
+     "month": "2025-03",
+     "hours": 7670
+    },
+    {
+     "month": "2025-04",
+     "hours": "7,770"
+    },
+    {
+     "month": "2025-05",
+     "hours": 8210
+    },
+    {
+     "month": "2025-06",
+     "hours": 7950
+    },
+    {
+     "month": "2025-07",
+     "hours": 8130
+    },
+    {
+     "month": "2025-08",
+     "hours": 8470
+    },
+    {
+     "month": "2025-09",
+     "hours": 7740
+    },
+    {
+     "month": "2025-10",
+     "hours": 8060
+    },
+    {
+     "month": "2025-11",
+     "hours": 7440
+    },
+    {
+     "month": "2025-12",
+     "hours": 8020
+    },
+    {
+     "month": "2026-01",
+     "hours": 8890
+    },
+    {
+     "month": "2026-02",
+     "hours": 8030
+    },
+    {
+     "month": "2026-03",
+     "hours": 8270
+    },
+    {
+     "month": "2026-04",
+     "hours": 9150
+    },
+    {
+     "month": "2026-05",
+     "hours": 8780
+    },
+    {
+     "month": "2026-06",
+     "hours": 9100
+    },
+    {
+     "month": "2026-07",
+     "hours": 9200
+    },
+    {
+     "month": "2026-08",
+     "hours": 7740
+    },
+    {
+     "month": "2026-09",
+     "hours": "8,530"
+    },
+    {
+     "month": "2026-10",
+     "hours": 7860
+    },
+    {
+     "month": "2026-11",
+     "hours": "8,590"
+    }
+   ],
+   "events": [
+    {
+     "ref": "INC-0005",
+     "when": "2025-11-17 16:20",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0019",
+     "when": "02/02/2026 01:45 PM",
+     "type": "Slip or fall",
+     "recordable": true,
+     "lost_days": 3
+    },
+    {
+     "ref": "INC-0029",
+     "when": "11/18/2025 05:00 PM",
+     "type": "Vehicle",
+     "recordable": true,
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0037",
+     "when": "10/28/2026 05:55 PM",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0039",
+     "when": "2026-06-25 08:20",
+     "type": "Laceration",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0054",
+     "when": "2026-08-20 15:45",
+     "type": "Slip or fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0061",
+     "when": "2026-02-21 17:00",
+     "type": "Electrical",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0062",
+     "when": "2026-04-30 18:35",
+     "type": "Vehicle",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0065",
+     "when": "2026-07-11 15:35",
+     "type": "Strain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0075",
+     "when": "2026-04-22 16:25",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0077",
+     "when": "03/20/2025 09:40 AM",
+     "type": "Vehicle",
+     "recordable": true,
+     "lost_days": 1
+    },
+    {
+     "ref": "INC-0083",
+     "when": "2026-05-12 17:10",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0089",
+     "when": "2026-02-23 09:35",
+     "type": "Slip or fall",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0100",
+     "when": "2026-08-04 15:25",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0102",
+     "when": "2025-01-09 18:40",
+     "type": "Sprain",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0115",
+     "when": "2025-04-17 13:15",
+     "type": "Electrical",
+     "recordable": true,
+     "lost_days": 1
+    },
+    {
+     "ref": "INC-0117",
+     "when": "2026-03-03 09:40",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0119",
+     "when": "2025-03-24 16:50",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0131",
+     "when": "07/26/2025 10:20 PM",
+     "type": "Vehicle",
+     "recordable": true,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0134",
+     "when": "2025-07-03 11:05",
+     "type": "Vehicle",
+     "recordable": "no",
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0149",
+     "when": "2025-02-07 15:45",
+     "type": "Sprain",
+     "recordable": true,
+     "lost_days": 2
+    },
+    {
+     "ref": "INC-0157",
+     "when": "2026-10-02 18:30",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0164",
+     "when": "10/06/2026 07:55 AM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0901",
+     "when": "last Tuesday",
+     "type": "Cut",
+     "recordable": "no",
+     "lost_days": 0
+    }
+   ]
+  },
+  {
+   "site": "Westfield",
+   "hours": [
+    {
+     "month": "2025-01",
+     "hours": 7540
+    },
+    {
+     "month": "2025-02",
+     "hours": 7580
+    },
+    {
+     "month": "2025-03",
+     "hours": 6950
+    },
+    {
+     "month": "2025-04",
+     "hours": 6980
+    },
+    {
+     "month": "2025-05",
+     "hours": 6260
+    },
+    {
+     "month": "2025-06",
+     "hours": 6350
+    },
+    {
+     "month": "2025-07",
+     "hours": 6820
+    },
+    {
+     "month": "2025-08",
+     "hours": "6,400"
+    },
+    {
+     "month": "2025-09",
+     "hours": 6460
+    },
+    {
+     "month": "2025-10",
+     "hours": 7140
+    },
+    {
+     "month": "2025-11",
+     "hours": "6,350"
+    },
+    {
+     "month": "2025-12",
+     "hours": "7,070"
+    },
+    {
+     "month": "2026-01",
+     "hours": 7730
+    },
+    {
+     "month": "2026-02",
+     "hours": 7370
+    },
+    {
+     "month": "2026-03",
+     "hours": 7360
+    },
+    {
+     "month": "2026-04",
+     "hours": "7,740"
+    },
+    {
+     "month": "2026-05",
+     "hours": 7710
+    },
+    {
+     "month": "2026-06",
+     "hours": 7640
+    },
+    {
+     "month": "2026-07",
+     "hours": 7130
+    },
+    {
+     "month": "2026-08",
+     "hours": 6600
+    },
+    {
+     "month": "2026-09",
+     "hours": 6950
+    },
+    {
+     "month": "2026-10",
+     "hours": 7570
+    },
+    {
+     "month": "2026-11",
+     "hours": 7950
+    }
+   ],
+   "events": [
+    {
+     "ref": "INC-0001",
+     "when": "2026-09-17 09:35",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0008",
+     "when": "2025-05-30 15:00",
+     "type": "Laceration",
+     "recordable": "yes",
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0010",
+     "when": "2025-08-01 22:25",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0011",
+     "when": "2026-07-22 16:20",
+     "type": "Strain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0015",
+     "when": "11/12/2026 10:25 AM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0031",
+     "when": "2026-09-01 16:30",
+     "type": "Strain",
+     "recordable": true,
+     "lost_days": 5
+    },
+    {
+     "ref": "INC-0041",
+     "when": "2025-03-01 16:50",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0072",
+     "when": "2025-01-04 11:35",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0073",
+     "when": "06/10/2026 02:05 PM",
+     "type": "Strain",
+     "recordable": "yes",
+     "lost_days": 8
+    },
+    {
+     "ref": "INC-0081",
+     "when": "2025-09-26 11:45",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0085",
+     "when": "04/03/2025 02:35 PM",
+     "type": "Cut",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0096",
+     "when": "2026-06-25 11:00",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0097",
+     "when": "2026-11-12 16:40",
+     "type": "Sprain",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0103",
+     "when": "2026-10-09 13:40",
+     "type": "Fall",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0106",
+     "when": "2026-03-19 14:20",
+     "type": "Laceration",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0110",
+     "when": "2026-05-11 14:55",
+     "type": "Vehicle",
+     "recordable": false,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0160",
+     "when": "01/08/2025 10:40 AM",
+     "type": "Laceration",
+     "recordable": true,
+     "lost_days": 0
+    },
+    {
+     "ref": "INC-0073",
+     "when": "06/10/2026 02:05 PM",
+     "type": "Strain",
+     "recordable": "yes",
+     "lost_days": 8
+    }
+   ]
+  }
+ ]
+}
