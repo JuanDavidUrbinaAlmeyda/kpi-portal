@@ -12,7 +12,7 @@ filters:
 
 indicators:
   - id: won_value
-    name: {en: Won so far this year, es: Ganado en lo que va del año}
+    name: {en: Sales won, es: Ventas ganadas}
     definition:
       en: The amount of every deal with the stage Won, counted in the year it closed. Deals agreed by word but not signed don't count.
       es: El valor de todos los negocios en etapa Ganado, en el año en que se cerraron. Lo acordado de palabra y sin firmar no cuenta.

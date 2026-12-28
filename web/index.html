@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-theme="indicators">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Indicators</title>
+    <meta name="description" content="A demo portal that cleans three messy exports, calculates the company's indicators and checks them against their source." />
+    <meta name="theme-color" content="#142a52" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      // Before the first paint, so a dark screen never flashes white.
+      try {
+        const saved = localStorage.getItem('plano-mode');
+        document.documentElement.dataset.mode = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

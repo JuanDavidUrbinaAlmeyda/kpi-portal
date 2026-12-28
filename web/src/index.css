@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@import './plano/plano.css';
+
+/* Chart colors. Both sets were checked for contrast and color blindness against the surface of their mode. */
+:root {
+  --chart-1: #2450ab;
+  --chart-2: #d9622b;
+  --heat-1: #9db6ea;
+  --heat-2: #7c9ee3;
+  --heat-3: #456dc4;
+  --heat-4: #2450ab;
+  --heat-5: #142a52;
+  --heat-ink-low: #15191d;
+  --heat-ink-high: #ffffff;
+}
+[data-mode='dark'] {
+  --chart-1: #5f8cf0;
+  --chart-2: #e07a48;
+  --heat-1: #34518f;
+  --heat-2: #4468b8;
+  --heat-3: #6489dd;
+  --heat-4: #8fb1ff;
+  --heat-5: #c4d5ff;
+  --heat-ink-low: #ffffff;
+  --heat-ink-high: #101316;
+}
+
+/* The columns of the sign-in drawing rise from the ground line. */
+@utility raise {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: raise 900ms var(--ease-settle) backwards;
+}
+
+@keyframes raise {
+  from {
+    transform: scaleY(0);
+  }
+}
